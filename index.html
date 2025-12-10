@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erika Alejandra Rueda Barjas | Ingeniera en Sistemas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#fefefe', 
+                        'secondary': '#1a1a1a', 
+                        'accent': '#dc2626', 
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            background-color: #000000;
+            color: #f3f4f6;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 1280px;
+        }
+        .card {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px -1px rgba(255, 255, 255, 0.05), 0 2px 4px -2px rgba(255, 255, 255, 0.05);
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(255, 255, 255, 0.1), 0 4px 6px -4px rgba(255, 255, 255, 0.1);
+        }
+
+        /* --- ESTILOS PARA EL EFECTO FADE ON SCROLL --- */
+        .fade-element {
+            opacity: 0;
+            transform: translateY(40px); /* Posición inicial (abajo) */
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+            will-change: opacity, transform;
+        }
+
+        .fade-element.visible {
+            opacity: 1;
+            transform: translateY(0); /* Posición final (original) */
+        }
+        
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="sticky top-0 z-50 bg-black/90 backdrop-blur-sm shadow-lg shadow-gray-900/50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#inicio" class="text-xl font-bold text-primary hover:text-accent transition duration-150">E. Rueda</a>
+            <div class="space-x-4 flex items-center">
+                <a href="#sobre-mi" class="text-sm font-medium text-primary hover:text-accent transition duration-150">Sobre Mí</a>
+                <a href="#certificaciones" class="text-sm font-medium text-primary hover:text-accent transition duration-150">Skills</a>
+                <a href="#proyectos" class="text-sm font-medium text-primary hover:text-accent transition duration-150">Proyectos</a>
+                <a href="#contacto" class="px-4 py-2 bg-accent text-white text-sm font-medium rounded-lg hover:bg-red-700 transition duration-150">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="pt-20 pb-24 md:pt-32 md:pb-40 bg-secondary">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-12">
+                
+                <div class="md:w-3/5 fade-element">
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-primary leading-tight">
+                        Erika Alejandra Rueda Barjas
+                    </h1>
+                    <p class="text-xl md:text-2xl text-accent font-semibold mt-2 mb-6">
+                        Ingeniera en Sistemas Computacionales | Enfocada en UX y Soluciones Robustas
+                    </p>
+                    <p class="text-lg text-gray-300 max-w-xl">
+                        Mi enfoque combina la solidez de la ingeniería de software con una profunda comprensión del diseño centrado en el usuario (UX). Utilizo la metodología de Don Norman (Niveles Visceral, Comportamental y Reflexivo) y las Capas de Garrett para asegurar que cada solución tecnológica no solo funcione, sino que brinde una experiencia intuitiva y significativa.
+                    </p>
+                    <div class="flex space-x-4 mt-8">
+                        <a href="https://instagram.com/erika.rueda" target="_blank" class="text-primary hover:text-accent transition duration-150"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                        <a href="https://facebook.com/erika.rueda" target="_blank" class="text-primary hover:text-accent transition duration-150"><i data-lucide="facebook" class="w-6 h-6"></i></a>
+                        <a href="https://www.tiktok.com/@erika.rueda" target="_blank" class="text-primary hover:text-accent transition duration-150"><i data-lucide="video" class="w-6 h-6"></i></a>
+                        <a href="https://wa.me/tunumero" target="_blank" class="text-primary hover:text-accent transition duration-150"><i data-lucide="message-square-text" class="w-6 h-6"></i></a>
+                        <a href="#contacto" class="text-primary hover:text-accent transition duration-150"><i data-lucide="mail" class="w-6 h-6"></i></a>
+                    </div>
+                </div>
+
+                <div class="md:w-2/5 flex justify-center fade-element delay-200">
+                    <div class="w-64 h-64 md:w-80 md:h-80 bg-accent/20 rounded-full flex items-center justify-center overflow-hidden border-4 border-accent shadow-xl relative">
+                        <img 
+                          src="Erika.jpg.jpg" 
+                          alt="Foto de perfil de Erika Alejandra Rueda Barajas"
+                          class="w-full h-full object-cover object-[center_30%]"
+                          onerror="this.src='https://via.placeholder.com/400x400?text=Foto+Perfil'" 
+                        />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre-mi" class="py-20 bg-black">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-primary mb-12 border-b-2 border-accent inline-block pb-1 fade-element">
+                    Filosofía de Diseño y UX <i data-lucide="flower" class="w-6 h-6 text-accent inline-block ml-2"></i>
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="fade-element delay-100">
+                        <h3 class="text-xl font-semibold text-primary mb-4 flex items-center gap-2">
+                            <i data-lucide="layers" class="w-5 h-5 text-accent"></i> Capas de Garrett: Del Estrategia a la Superficie
+                        </h3>
+                        <p class="text-gray-300">
+                            Mi proceso inicia en la capa de <span class="font-bold text-primary">Estrategia</span>, definiendo los objetivos de negocio y las necesidades del usuario. Luego, abordo el <span class="font-bold text-primary">Alcance</span> (requerimientos funcionales), la <span class="font-bold text-primary">Estructura</span> (diseño de interacción), el <span class="font-bold text-primary">Esqueleto</span> (wireframes) y finalmente la <span class="font-bold text-primary">Superficie</span> (diseño visual), asegurando un flujo de trabajo cohesivo y bien fundamentado.
+                        </p>
+                    </div>
+                    <div class="fade-element delay-200">
+                        <h3 class="text-xl font-semibold text-primary mb-4 flex items-center gap-2">
+                            <i data-lucide="aperture" class="w-5 h-5 text-accent"></i> Niveles de Diseño de Norman: Experiencia Completa
+                        </h3>
+                        <ul class="space-y-3 text-gray-300 list-disc list-inside">
+                            <li><span class="font-bold text-primary">Nivel Visceral:</span> Estética y primera impresión. Mi trabajo es visualmente limpio, moderno y profesional.</li>
+                            <li><span class="font-bold text-primary">Nivel Comportamental:</span> Usabilidad y función. Los sistemas que diseño son eficientes y fáciles de usar.</li>
+                            <li><span class="font-bold text-primary">Nivel Reflexivo:</span> Identidad, cultura y significado. Busco que mis proyectos dejen una huella positiva y estratégica.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certificaciones" class="py-20 bg-secondary">
+            <div class="container mx-auto px-4">
+                <div class="fade-element">
+                    <h2 class="text-3xl font-bold text-primary text-center mb-12">Certificaciones Tecnológicas Clave</h2>
+                    <p class="text-center text-lg text-gray-400 mb-10 max-w-3xl mx-auto">
+                        La base de mi trabajo está respaldada por certificaciones en múltiples dominios, asegurando tanto la competencia técnica como la aplicación creativa.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
+                    <div class="card fade-element p-4 bg-secondary/70 rounded-xl text-center shadow-lg hover:border-accent border border-secondary/70">
+                        <i data-lucide="cloud" class="w-8 h-8 mx-auto text-accent mb-2"></i>
+                        <p class="font-semibold text-primary text-sm">Cisco Networking</p>
+                    </div>
+                    <div class="card fade-element delay-100 p-4 bg-secondary/70 rounded-xl text-center shadow-lg hover:border-accent border border-secondary/70">
+                        <i data-lucide="layout-grid" class="w-8 h-8 mx-auto text-accent mb-2"></i>
+                        <p class="font-semibold text-primary text-sm">Microsoft Solutions</p>
+                    </div>
+                    <div class="card fade-element delay-200 p-4 bg-secondary/70 rounded-xl text-center shadow-lg hover:border-accent border border-secondary/70">
+                        <i data-lucide="palette" class="w-8 h-8 mx-auto text-accent mb-2"></i>
+                        <p class="font-semibold text-primary text-sm">Adobe Creative</p>
+                    </div>
+                    <div class="card fade-element delay-300 p-4 bg-secondary/70 rounded-xl text-center shadow-lg hover:border-accent border border-secondary/70">
+                        <i data-lucide="layers-3d" class="w-8 h-8 mx-auto text-accent mb-2"></i>
+                        <p class="font-semibold text-primary text-sm">SolidWorks Design</p>
+                    </div>
+                    <div class="card fade-element delay-100 p-4 bg-secondary/70 rounded-xl text-center shadow-lg hover:border-accent border border-secondary/70">
+                        <i data-lucide="database" class="w-8 h-8 mx-auto text-accent mb-2"></i>
+                        <p class="font-semibold text-primary text-sm">Oracle Databases</p>
+                    </div>
+                    <div class="card fade-element delay-200 p-4 bg-secondary/70 rounded-xl text-center shadow-lg hover:border-accent border border-secondary/70">
+                        <i data-lucide="fingerprint" class="w-8 h-8 mx-auto text-accent mb-2"></i>
+                        <p class="font-semibold text-primary text-sm">IC (Information Mgmt)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="py-20 bg-black">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-primary mb-12 text-center fade-element">Proyectos Destacados</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    
+                    <div class="card fade-element bg-secondary p-6 rounded-xl border-t-4 border-accent">
+                        <i data-lucide="gantt-chart" class="w-6 h-6 text-accent mb-3"></i>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Sistema de Gestión de Red</h3>
+                        <p class="text-gray-300 text-sm">Desarrollo de una solución para monitoreo y gestión automatizada de infraestructura de red (basado en Cisco). <span class="font-bold text-primary">Foco: Estructura, Comportamiento.</span></p>
+                        <a href="#" class="mt-4 text-accent text-sm inline-block hover:underline">Ver Caso de Estudio &rarr;</a>
+                    </div>
+
+                    <div class="card fade-element delay-100 bg-secondary p-6 rounded-xl border-t-4 border-accent">
+                        <i data-lucide="edit-3" class="w-6 h-6 text-accent mb-3"></i>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Interfaz de Usuario (Adobe UX)</h3>
+                        <p class="text-gray-300 text-sm">Rediseño de un portal interno, mejorando la usabilidad en un 40% según métricas de tarea. Aplicación de principios de diseño Visceral. <span class="font-bold text-primary">Foco: Superficie, Visceral.</span></p>
+                        <a href="#" class="mt-4 text-accent text-sm inline-block hover:underline">Ver Diseño &rarr;</a>
+                    </div>
+
+                    <div class="card fade-element delay-200 bg-secondary p-6 rounded-xl border-t-4 border-accent">
+                        <i data-lucide="trending-up" class="w-6 h-6 text-accent mb-3"></i>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Optimización de Base de Datos</h3>
+                        <p class="text-gray-300 text-sm">Migración y optimización de base de datos Oracle, reduciendo el tiempo de consulta promedio. <span class="font-bold text-primary">Foco: Estrategia, Alcance.</span></p>
+                        <a href="#" class="mt-4 text-accent text-sm inline-block hover:underline">Ver Impacto &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-20 bg-secondary/50">
+            <div class="container mx-auto px-4 text-center fade-element">
+                <h2 class="text-3xl font-bold text-primary mb-4">Conectemos</h2>
+                <p class="text-lg text-gray-400 mb-8 max-w-xl mx-auto">
+                    Si buscas soluciones tecnológicas con una base sólida de ingeniería y un enfoque en la experiencia del usuario (UX), no dudes en contactarme.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-6">
+                    <a href="mailto:erika.rueda@example.com" class="px-8 py-3 bg-accent text-white font-semibold rounded-lg hover:bg-red-700 transition duration-150 flex items-center justify-center gap-2">
+                        <i data-lucide="mail" class="w-5 h-5"></i> Enviar Correo
+                    </a>
+                    <a href="https://wa.me/tunumero" target="_blank" class="px-8 py-3 bg-primary text-accent font-semibold rounded-lg hover:bg-gray-700 hover:text-white transition duration-150 flex items-center justify-center gap-2 border border-accent">
+                        <i data-lucide="message-square-text" class="w-5 h-5"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-accent text-white py-6">
+        <div class="container mx-auto px-4 text-center text-sm">
+            <p>&copy; 2025 Erika Alejandra Rueda Barjas. Portafolio de Ingeniería & Diseño UX.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // Creamos el observador
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    // Si el elemento es visible en la pantalla
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    } else {
+                        // AQUÍ ESTÁ LA MAGIA: Si el elemento SALE de la pantalla,
+                        // le quitamos la clase. Esto resetea la animación.
+                        entry.target.classList.remove('visible');
+                    }
+                });
+            }, {
+                // threshold 0.1 significa que se activa al ver el 10% del elemento
+                // y se desactiva cuando queda menos del 10% visible
+                threshold: 0.1 
+            });
+
+            const fadeElements = document.querySelectorAll('.fade-element');
+            fadeElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
